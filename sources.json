@@ -1,0 +1,75 @@
+{
+  "college_name": "New Horizon Institute of Technology",
+  "base_url": "https://nhitm.ac.in/",
+  "max_pages_to_crawl": 50,
+  "crawl_delay_seconds": 0.4,
+  "use_sitemap": true,
+  "seed_urls": [
+    "https://nhitm.ac.in/",
+    "https://nhitm.ac.in/about-us/",
+    "https://nhitm.ac.in/admission_page/",
+    "https://nhitm.ac.in/know-your-fees/",
+    "https://nhitm.ac.in/academics_page/",
+    "https://nhitm.ac.in/training-placement-department/",
+    "https://nhitm.ac.in/life-at-nhitm/",
+    "https://nhitm.ac.in/newsletter-media/",
+    "https://nhitm.ac.in/computer/",
+    "https://nhitm.ac.in/computer-science-design/",
+    "https://nhitm.ac.in/artificial-intelligence-data-science/",
+    "https://nhitm.ac.in/mechanical/",
+    "https://nhitm.ac.in/mechatronics/",
+    "https://nhitm.ac.in/civil/",
+    "https://nhitm.ac.in/humanities-and-applied-science/",
+    "https://nhitm.ac.in/central_library/",
+    "https://nhitm.ac.in/examination/",
+    "https://nhitm.ac.in/research/",
+    "https://nhitm.ac.in/contact-us/"
+  ],
+  "pdf_urls": [
+    {
+      "url": "https://nhitm.ac.in/wp-content/uploads/2026/08/Nhitm-Admission-Brochure-2026.pdf",
+      "category": "admission"
+    },
+    {
+      "url": "https://nhitm.ac.in/wp-content/uploads/2026/08/NHITM-FE-FEES-STRUCTURE-26-27.pdf",
+      "category": "fee"
+    },
+    {
+      "url": "https://nhitm.ac.in/wp-content/uploads/2026/08/NHITM-DSE-FEES-STRUCTURE-26-27.pdf",
+      "category": "fee"
+    },
+    {
+      "url": "https://nhitm.ac.in/wp-content/uploads/2026/08/NHITM-ME-FEES-STRUCTURE-26-27.pdf",
+      "category": "fee"
+    }
+  ],
+  "include_url_keywords": [],
+  "exclude_url_keywords": [
+    "login",
+    "wp-admin",
+    "wp-content/uploads",
+    "calendar",
+    "archive",
+    "tag/",
+    "author/",
+    "mailto:",
+    "tel:",
+    "javascript:",
+    "wp-json",
+    "feed"
+  ],
+  "exclude_pdf_keywords": [
+    "merit-list",
+    "merit_list",
+    "information_brochure_ug_pg",
+    "drought_affected",
+    "accession-list",
+    "syllabus",
+    "_tt_",
+    "timetable",
+    "2021/",
+    "2022/",
+    "2023/",
+    "2024/"
+  ]
+}

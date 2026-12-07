@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+college_vector_db/
+temp_*.pdf
+.DS_Store
